@@ -1,0 +1,30 @@
+<!-- IMPORTANT: For full functionality, open this app via http://localhost:5000 (the backend server), NOT via Live Server or port 5501. This ensures API requests work correctly. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Study Material Access</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Smart Study Material Access</h1>
+    <form id="materialForm">
+      <input type="text" id="studentId" placeholder="Enter Student ID" required>
+      <input type="email" id="email" placeholder="Enter Your Email" required>
+      
+      <label for="subject">Select Subject:</label>
+      <select id="subject" required>
+        <option value="">--Choose Subject--</option>
+        <option value="math">Mathematics</option>
+        <option value="physics">Physics</option>
+        <option value="literature">Literature</option>
+      </select>
+
+      <button type="submit">Get Materials</button>
+    </form>
+    <p id="message"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
